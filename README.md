@@ -1,40 +1,28 @@
 # Nexora InterviewAI
 
-An AI-powered mock technical interview platform for practicing technical interviews through voice interaction and live coding.
+A self-contained interview-practice MVP built with vanilla HTML, CSS, and JavaScript.
 
-## Features
+## Current functionality
 
-- Voice-based technical interviews
-- Live coding editor and timed challenges
-- Video-based interview monitoring
-- AI-generated interview feedback and evaluation
-
-## Technology
-
-- **Frontend:** Next.js 14, TypeScript, Tailwind CSS, Framer Motion
-- **Backend:** Node.js, TypeScript, Express, WebSockets
-- **AI and media:** Google Gemini, ElevenLabs, Twelve Labs
-
-## Get the source code
-
-This repository currently includes the application as a Git submodule in `Nexora-InterviewAI/`.
-
-Clone with the project files:
-
-```bash
-git clone --recurse-submodules https://github.com/spr738/Nexora-InterviewA.git
-```
-
-If you already cloned without submodules:
-
-```bash
-git submodule update --init --recursive
-```
+- Choose a role and difficulty.
+- Generate a practice question from a small built-in question bank.
+- Write and save an answer locally in the current browser session.
+- Use a simple self-review checklist after answering.
 
 ## Run locally
 
-Use the setup instructions and environment-variable requirements included with the application. You will need Node.js 18+ and the required API credentials for the enabled AI and media services.
+Open `index.html` in a modern browser. No build tools or API keys are required.
 
-## License and credits
+## Project status and scope
 
-The application is based on an existing open-source project distributed under the MIT License. Original copyright and license notices must be retained when redistributing the source code.
+This is an independently structured starter implementation. It currently provides question practice and self-review only. Live voice interviews, AI-generated evaluation, video monitoring, authentication, and a live coding execution environment are not implemented.
+
+## Technology
+
+- HTML5
+- CSS3
+- Vanilla JavaScript
+
+## Development
+
+The application is intentionally dependency-free. Contributions should include clear setup instructions and tests for new functionality.
